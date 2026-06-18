@@ -1,3 +1,4 @@
+If you like the project and want to support it: https://ko-fi.com/latenightai
 # Corvus Story Core
 
 > A local-first, LLM-powered interactive-fiction engine. Corvus runs the
